@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "claude-desktop-theme",
+  "name": "T3 Code Theme",
+  "version": "1.0.0",
+  "description": "Neutral dark and light app and terminal themes inspired by T3 Code (not affiliated with T3 Code).",
+  "publisher": "gomez5757",
+  "license": "MIT",
+  "repository": "https://github.com/gomez5757/orca-plugin-t3-code-theme",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "dark",
+        "title": "T3 Code Dark",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "light",
+        "title": "T3 Code Light",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "dark",
+        "title": "T3 Code Dark",
+        "path": "terminal/dark.json"
+      },
+      {
+        "id": "light",
+        "title": "T3 Code Light",
+        "path": "terminal/light.json"
+      }
+    ]
+  }
+}
