@@ -4,6 +4,10 @@ Neutral dark and light app and terminal themes for [Orca](https://github.com/sta
 
 > **Disclaimer:** This is an **unofficial theme inspired by T3 Code**. It is not affiliated with, endorsed by, or maintained by T3 Code.
 
+## Preview
+
+![T3 Code Theme for Orca preview](assets/preview.png)
+
 ## What's included
 
 This is a data-only plugin (`execution: "data"`) — no code runs and no extra permissions are requested.
