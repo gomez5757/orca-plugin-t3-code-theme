@@ -1,5 +1,7 @@
 # T3 Code Theme for Orca
 
+[English](README.md) · [简体中文](README.zh-CN.md)
+
 Neutral dark and light app and terminal themes for [Orca](https://github.com/stablyai/orca), designed for high contrast and zero color cast.
 
 > **Disclaimer:** This is an **unofficial theme inspired by T3 Code**. It is not affiliated with, endorsed by, or maintained by T3 Code.
