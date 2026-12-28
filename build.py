@@ -60,6 +60,8 @@ ANSI = {
 
 for mode in ("dark", "light"):
     c = {k: oklch_hex(v) for k, v in src[mode].items()}
+    if mode == "light" and c["textMuted"].lower() == "#737373":
+        c["textMuted"] = "#707070"
     theme = {"base": mode, "tokens": {t: c[k] for t, k in MAP.items()}}
     json.dump(theme, open(f"{OUT}/themes/{mode}.json", "w"), indent=2)
     term = {"schemaVersion": 1, "mode": mode, "terminal": {
